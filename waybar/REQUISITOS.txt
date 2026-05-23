@@ -1,0 +1,46 @@
+=====================================================
+REQUISITOS PARA IMPLEMENTACIÓN DE WAYBAR (BACKUP)
+=====================================================
+
+Esta configuración está diseñada para funcionar principalmente bajo Hyprland.
+
+1. FUENTES NECESARIAS:
+---------------------
+- JetBrainsMono Nerd Font (Crucial para los iconos y el estilo general)
+
+2. DEPENDENCIAS DE SISTEMA (PAQUETES):
+--------------------------------------
+- waybar (El panel principal)
+- hyprland (Necesario para los módulos de workspaces, window y language)
+- wttrbar (Para el módulo de clima/weather)
+- waybar-module-pacman-updates (Para el contador de actualizaciones)
+- btop (Monitor de sistema, se abre al hacer click en CPU/Memoria)
+- networkmanager / impala (Para la gestión de red vía TUI)
+- wiremix / pulseaudio / pamixer (Para el control de audio)
+- swayosd (Para las notificaciones visuales de volumen y brillo)
+- bluez / bluez-utils (Para el funcionamiento del módulo Bluetooth)
+- playerctl (Necesario para el módulo mpris/media player)
+
+3. FRAMEWORK OMARCHY:
+---------------------
+Gran parte de las funcionalidades interactivas (on-click) dependen de "Omarchy". 
+Asegúrate de tener instalados los scripts de Omarchy o ajustar las rutas en `config.jsonc`.
+Especialmente:
+- omarchy-menu
+- omarchy-update-available
+- omarchy-voxtype-*
+- omarchy-toggle-idle
+- omarchy-launch-or-focus-tui
+- omarchy-launch-bluetooth
+
+4. ARCHIVOS INCLUIDOS:
+----------------------
+- config.jsonc: Configuración principal.
+- style.css: Estilos generales.
+- rose-pine.css: Definición de colores del tema Rosé Pine.
+- v21.png: Asset visual (posiblemente usado en scripts o fondo).
+
+5. NOTAS DE INSTALACIÓN:
+------------------------
+Copia el contenido de esta carpeta a `~/.config/waybar/` en la nueva computadora.
+Asegúrate de que la variable de entorno $OMARCHY_PATH esté definida si vas a usar los indicadores de idle y silencio.
